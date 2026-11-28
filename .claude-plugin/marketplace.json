@@ -1,0 +1,18 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "guykamin5644",
+  "owner": {
+    "name": "guykamin5644",
+    "url": "https://github.com/guykamin5644"
+  },
+  "metadata": {
+    "description": "Claude Code plugins by guykamin5644"
+  },
+  "plugins": [
+    {
+      "name": "explain",
+      "source": "./plugins/explain",
+      "description": "TODO: one-line description of the explain skill"
+    }
+  ]
+}

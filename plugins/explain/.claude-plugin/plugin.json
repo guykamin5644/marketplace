@@ -1,0 +1,12 @@
+{
+  "name": "explain",
+  "version": "0.1.0",
+  "description": "TODO: one-line description of the explain skill",
+  "author": {
+    "name": "guykamin5644",
+    "url": "https://github.com/guykamin5644"
+  },
+  "homepage": "https://github.com/guykamin5644/marketplace",
+  "repository": "https://github.com/guykamin5644/marketplace",
+  "license": "MIT"
+}
