@@ -12,7 +12,7 @@
     {
       "name": "explain",
       "source": "./plugins/explain",
-      "description": "TODO: one-line description of the explain skill"
+      "description": "Re-explain Claude's last response with more context, in ASD-STE100 Simplified Technical English."
     }
   ]
 }

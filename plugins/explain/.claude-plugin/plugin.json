@@ -1,7 +1,7 @@
 {
   "name": "explain",
-  "version": "0.1.0",
-  "description": "TODO: one-line description of the explain skill",
+  "version": "0.2.0",
+  "description": "Re-explain Claude's last response with more context, in ASD-STE100 Simplified Technical English.",
   "author": {
     "name": "guykamin5644",
     "url": "https://github.com/guykamin5644"

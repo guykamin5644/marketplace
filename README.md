@@ -15,7 +15,7 @@ In Claude Code:
 
 | Plugin | Version | Description |
 | --- | --- | --- |
-| [explain](plugins/explain) | 0.1.0 | TODO |
+| [explain](plugins/explain) | 0.2.0 | Run `/explain:explain` when you're lost: Claude re-explains its last response with context, in [ASD-STE100 Simplified Technical English](https://www.asd-ste100.org/). |
 
 ## Adding a plugin
 
