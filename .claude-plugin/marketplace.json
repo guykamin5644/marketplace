@@ -13,6 +13,16 @@
       "name": "explain",
       "source": "./plugins/explain",
       "description": "Re-explain Claude's last response with more context, in ASD-STE100 Simplified Technical English."
+    },
+    {
+      "name": "pr-body",
+      "source": "./plugins/pr-body",
+      "description": "Write or update a pull request body from a fixed template, in ASD-STE100 Simplified Technical English."
+    },
+    {
+      "name": "repitch",
+      "source": "./plugins/repitch",
+      "description": "Re-pitch Claude's last response in ASD-STE100 Simplified Technical English."
     }
   ]
 }

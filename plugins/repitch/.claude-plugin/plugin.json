@@ -1,0 +1,12 @@
+{
+  "name": "repitch",
+  "version": "0.1.0",
+  "description": "Re-pitch Claude's last response in ASD-STE100 Simplified Technical English.",
+  "author": {
+    "name": "guykamin5644",
+    "url": "https://github.com/guykamin5644"
+  },
+  "homepage": "https://github.com/guykamin5644/marketplace",
+  "repository": "https://github.com/guykamin5644/marketplace",
+  "license": "MIT"
+}
