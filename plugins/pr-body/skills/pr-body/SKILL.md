@@ -18,6 +18,10 @@ Update the PR body using this template. Be clear and concise. Use ASD-STE100 Sim
 
 <Explain what was done to achieve the goal of this PR>
 
+## What were the alternatives, if any
+
+<Explain what approaches were decided not to take and why>
+
 ## How it was verified
 
 <Explain how the changes presented in this PR were tested>
