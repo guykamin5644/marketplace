@@ -1,6 +1,5 @@
 {
   "name": "explain",
-  "version": "0.1.0",
   "description": "Re-explain Claude's last response with more context, in ASD-STE100 Simplified Technical English.",
   "author": {
     "name": "guykamin5644",

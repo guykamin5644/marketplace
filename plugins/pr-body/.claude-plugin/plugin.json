@@ -1,6 +1,5 @@
 {
   "name": "pr-body",
-  "version": "0.1.0",
   "description": "Write or update a pull request body from a fixed template, in ASD-STE100 Simplified Technical English.",
   "author": {
     "name": "guykamin5644",
