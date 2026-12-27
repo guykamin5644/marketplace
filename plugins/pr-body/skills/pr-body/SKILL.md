@@ -20,7 +20,7 @@ Update the PR body using this template. Be clear and concise. Use ASD-STE100 Sim
 
 ## What were the alternatives, if any
 
-<Explain what approaches were decided not to take and why>
+<Explain what paths were decided not to take and why>
 
 ## How it was verified
 
